@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About - Project D</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body { cursor: none; }
+    .custom-cursor { position: fixed; top:0; left:0; width:30px; height:30px; background: rgba(70, 228, 196, 0.972); border-radius:50%; transform: translate(-50%, -50%); pointer-events:none; z-index:9999; mix-blend-mode:difference; transition: transform 0.1s ease; }
+    .cursor-dot { width:5px; height:5px; background:#efe7e7; border-radius:50%; position:fixed; transform: translate(-50%, -50%); pointer-events:none; z-index:10000; }
+  </style>
+</head>
+<body class="bg-black text-white overflow-x-hidden">
+
+  <!-- Custom Cursor -->
+  <div class="custom-cursor" id="cursor"></div>
+  <div class="cursor-dot" id="cursor-dot"></div>
+
+  <!-- Navbar -->
+  <nav class="flex justify-between items-center px-8 py-4 border-b border-white/10">
+    <h1 class="text-2xl font-bold tracking-wider text-white animate-pulse drop-shadow-[0_0_15px_#ffffff]">
+     PROJECT D
+    </h1>
+
+    <ul class="flex gap-8 text-sm">
+      <li><a href="index.html" class="hover:scale-110 transition-transform duration-200">Home</a></li>
+      <li><a href="map.html" class="hover:scale-110 transition-transform duration-200">Map</a></li>
+      <li><a href="achievements.html" class="hover:scale-110 transition-transform duration-200">Achievements</a></li>
+      <li><a href="about.html" class="hover:scale-110 transition-transform duration-200">About</a></li>
+    </ul>
+  </nav>
+
+  <!-- About Page Content -->
+  <!-- About Page Content -->
+<section class="min-h-screen bg-black flex flex-col justify-center items-center py-20 px-8">
+  <h1 class="text-5xl font-bold text-green-400  mb-12">
+    About Project D
+  </h1>
+
+  <div class="max-w-3xl space-y-8 text-center">
+    <p class="text-gray-400 text-lg">
+      Founded in the shadowsof the city, Project D <span class="text-white  font-bold">aims</span> to control the network.
+    </p>
+
+    <p class="text-gray-400 text-lg">
+       <span class="text-white  font-bold">Loyalty above all</span>. Power comes from respect and fear.
+    </p>
+
+    <p class="text-gray-400 text-lg">
+      Operations include <span class="text-white  font-bold">logistics</span>, <span class="text-white  font-bold"> control</span>, and <span class="text-white  font-bold">protection</span>.
+    </p>
+
+    <p class="text-gray-400 text-lg">
+      so if you have the guts to create legacy, join in.
+
+
+
+    </p>
+
+    
+    <p>ok lol... its just a fun project inspired by <a href="https://en.wikipedia.org/wiki/Initial_D" style="text-decoration: underline;">initial-d</a> anime. You can ignore this one</p>
+  </div>
+</section>
+
+    <!--after paste--> 
+  <script>
+    const cursor = document.getElementById("cursor");
+    const dot = document.getElementById("cursor-dot");
+    document.addEventListener("mousemove", (e) => {
+      cursor.style.top = `${e.clientY}px`;
+      cursor.style.left = `${e.clientX}px`;
+      dot.style.top = `${e.clientY}px`;
+      dot.style.left = `${e.clientX}px`;
+    });
+  </script>
+</body>
+</html>

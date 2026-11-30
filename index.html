@@ -1,0 +1,93 @@
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Project D</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      body {
+        cursor: none; /* Hide default cursor */
+      }
+      .custom-cursor {
+        position: fixed;
+        top: 0;
+        left: 0; 
+        width: 30px;
+        height: 30px;
+        background: rgba(70, 197, 228, 0.972);
+        border-radius: 50%;
+        transform: translate(-50%, -50%);
+        pointer-events: none;
+        z-index: 9999;
+        mix-blend-mode: difference;
+        transition: transform 0.1s ease;
+      }
+      .cursor-dot {
+        width: 5px;
+        height: 5px;
+        background: #efe7e7;
+        border-radius: 50%;
+        position: fixed;
+        transform: translate(-50%, -50%);
+        pointer-events: none;
+        z-index: 10000;
+      }
+    </style>
+  </head>
+  <body class="bg-black text-white overflow-x-hidden">
+    <!-- Custom Cursor -->
+    <div class="custom-cursor" id="cursor"></div>
+    <div class="cursor-dot" id="cursor-dot"></div>
+
+    <!-- Navbar -->
+    <nav class="flex justify-between items-center px-8 py-4 border-b border-white/10">
+    <h1 class="text-2xl font-bold tracking-wider text-white animate-pulse drop-shadow-[0_0_15px_#ffffff]">
+     PROJECT D
+    </h1>
+
+
+      <ul class="flex gap-8 text-sm">
+        <li><a href="index.html" class="hover:scale-110 transition-transform duration-200">Home</a></li>
+        <li><a href="map.html" class="hover:scale-110 transition-transform duration-200">Map</a></li>
+       <li><a href="achievements.html" class="hover:scale-110 transition-transform duration-200">Achievements</a></li>
+        <li><a href="about.html" class="hover:scale-110 transition-transform duration-200">About</a></li>
+
+      </ul> 
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="flex flex-col justify-center items-center h-[85vh] text-center">
+      <h2 class="text-6xl font-bold mb-6"></h2>
+      <p class="text-white/70 max-w-xl"></p>
+      <button class="mt-10 px-6 py-3 border border-white/20 hover:bg-white hover:text-black transition duration-300 rounded-full">
+        Be The Member
+      </button>
+    </section>
+
+    
+
+
+    <script>
+  // Custom cursor
+   const cursor = document.getElementById("cursor");
+   const dot = document.getElementById("cursor-dot");
+   document.addEventListener("mousemove", (e) => {
+    cursor.style.top = `${e.clientY}px`;
+    cursor.style.left = `${e.clientX}px`;
+    dot.style.top = `${e.clientY}px`;
+    dot.style.left = `${e.clientX}px`;
+   });
+
+  // Typing effect for heading
+   let i = 0, txt = "WELCOME TO THE SITE";
+   const el = document.querySelector("h2");
+    (function type() {
+     if (i < txt.length) {
+      el.textContent += txt.charAt(i++);
+      setTimeout(type, 100); // speed (100ms per letter)
+      }
+    })();
+    </script>
+
+  </body>
+</html>
+ 
